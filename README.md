@@ -1,4 +1,4 @@
-# Spotube Vibe — Cài đặt nhanh 1-Click (v1.6.1)
+# Spotube Vibe — Cài đặt nhanh 1-Click (v1.6.2)
 
 Trình phát nhạc YouTube Music desktop siêu nhẹ, lời bài hát đồng bộ đa nguồn (LRCLib / Musixmatch / NetEase), phát nối tiếp không khựng và **Multi-Theme Studio (22 chủ đề + 805+ giao diện Anime/Japanese tự phối màu theo ảnh nền)**.
 
@@ -7,5 +7,5 @@ Trình phát nhạc YouTube Music desktop siêu nhẹ, lời bài hát đồng b
 2. Mở tệp vừa tải và bấm **Cài đặt Spotube** (mặc định cài vào `%LocalAppData%\Spotube`, **không cần quyền Administrator**).
 3. Mở **Spotube** từ màn hình Desktop hoặc Start Menu — có sẵn nút tự cập nhật trong app cho các phiên bản mới!
 
-## Cập nhật mới nhất (`v1.6.1`)
-- Đổi mới icon Sakura Pulse sắc nét, phát hành bộ cài 1-click Spotube_Setup.exe và đồng bộ tự cập nhật qua Spotube_released.
+## Cập nhật mới nhất (`v1.6.2`)
+- Đổi mới icon Sakura Pulse sắc nét, phát hành bộ cài 1-click Spotube_Setup.exe và tự động dự phòng kênh cập nhật.
