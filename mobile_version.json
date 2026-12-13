@@ -1,0 +1,10 @@
+{
+    "version":  "0.2.0",
+    "versionCode":  2,
+    "repo":  "nguyenhoanthien555-collab/Spotube_released",
+    "branch":  "main",
+    "apkUrl":  "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
+    "iosUrl":  "https://github.com/nguyenhoanthien555-collab/Spotube_released",
+    "sha256":  "1172ea10be1b9a9478b910a866bbf8348195fcc5daa082e0ed0ec26b19dc57b1",
+    "changelog":  "S\u1eeda tri\u1ec7t \u0111\u1ec3 l\u1ed7i t\u1ef1 d\u1eebng nh\u1ea1c khi ch\u1ea1y n\u1ec1n/tab ra ngo\u00e0i nh\u1edd Android Foreground Service (MediaStyle + MediaSession + WakeLock), tr\u00ecnh ph\u00e1t t\u1ef1 ph\u1ee5c h\u1ed3i lu\u1ed3ng ph\u00e1t, nh\u1eadp phi\u00ean YouTube Music b\u1eb1ng t\u1ec7p/cookie v\u00e0 t\u1ed1i \u01b0u hi\u1ec7u n\u0103ng cu\u1ed9n."
+}
