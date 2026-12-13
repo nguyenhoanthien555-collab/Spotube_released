@@ -1,10 +1,10 @@
 {
-    "version": "0.2.1",
-    "versionCode": 3,
+    "version": "0.3.0",
+    "versionCode": 4,
     "repo": "nguyenhoanthien555-collab/Spotube_released",
     "branch": "main",
     "apkUrl": "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
     "iosUrl": "https://github.com/nguyenhoanthien555-collab/Spotube_released",
-    "sha256": "2f502abc37c4294b7d9c196affbcede25b88a46269d8fa7b05b7c8ad3ce4ddb4",
-    "changelog": "Sửa triệt để lỗi MediaPlayer (-1004) / đứt đoạn sau ~1 MB nhờ chuyển luồng chính sang client VISIONOS + visitorData, kiểm tra vượt mốc 1 MB trước khi phát, ghép nối lại chunk đọc thiếu trong proxy cục bộ, sửa xung đột hủy phiên phát và nâng cấp tự phục hồi 3 tầng."
+    "sha256": "3c83c535d607ea148946cc50463e4a870c82ddf65565749256a0103d4fcd77b0",
+    "changelog": "Ra mắt Tài khoản Sora Cloud (Email/Mật khẩu + Đăng nhập 1 chạm Google qua Chrome Custom Tab): tự động đồng bộ bài hát yêu thích, playlist, album/nghệ sĩ đã lưu, lịch sử nghe và giao diện/EQ lên Firebase Cloud Firestore, gộp dữ liệu mượt mà từ chế độ Khách và luôn giữ nguyên nhạc đã tải offline khi đăng xuất."
 }
