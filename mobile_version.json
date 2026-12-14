@@ -1,10 +1,10 @@
 {
-  "version": "0.4.1",
-  "versionCode": 6,
+  "version": "0.5.0",
+  "versionCode": 7,
   "repo": "nguyenhoanthien555-collab/Spotube_released",
   "branch": "main",
   "apkUrl": "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
   "iosUrl": "https://github.com/nguyenhoanthien555-collab/Spotube_released",
-  "sha256": "056f91521df75aef61e651469c78f0f43941834918921925ddf229cd0bbf9437",
-  "changelog": "Đồng bộ trang Home YouTube Music cá nhân hóa 2 chiều với Sora PC (Khám phá & Tuyển tập nổi bật đúng gu tài khoản, chặn danh sách Top ẩn danh ghi đè khi đã đăng nhập Sora Cloud), sửa triệt để xung đột vuốt ngang/dọc trên Home (khóa trục axis-lock mượt 1:1), nâng cấp lưới Theme 2 cột gọn gàng trong Cài đặt, chuyển toàn bộ lời gọi JNI sang luồng nền và gỡ animation thừa giúp cuộn siêu mượt."
+  "sha256": "82907d5cd25ad845750734fccd24f9d387b9d3982998b8f4fdc23c45873463f0",
+  "changelog": "Đại tu giao diện Sora Mobile 2.0 (Velvet Editorial + Liquid Capsule): Topbar 1 tầng kèm lời chào theo giờ, Mini-Player capsule 60dp nổi với nút Play tròn & vạch tiến độ mảnh, Bottom Bar 4 tab 100% tiếng Việt (Trang chủ, Tìm kiếm, Thư viện, Hàng đợi), Quick-Picks 2 cột & kệ bìa editorial không khung trên Trang chủ, Now Playing kiểu Spotify với nền mờ động & thẻ Lời bài hát kính trong suốt đồng bộ sẵn từ 0:00 (LRCLib + NetEase, tự ẩn dòng phụ trùng ngôn ngữ, nhãn Song ngữ), hàng nút icon gọn, Hàng đợi phẳng kèm menu ⋯, lưới tâm trạng hài hòa ở Tìm kiếm và sửa triệt để lỗi màu trắng đục trên Liquid Glass."
 }
