@@ -1,10 +1,10 @@
 {
-  "version": "0.5.0",
-  "versionCode": 7,
+  "version": "0.6.0",
+  "versionCode": 8,
   "repo": "nguyenhoanthien555-collab/Spotube_released",
   "branch": "main",
   "apkUrl": "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
   "iosUrl": "https://github.com/nguyenhoanthien555-collab/Spotube_released",
-  "sha256": "82907d5cd25ad845750734fccd24f9d387b9d3982998b8f4fdc23c45873463f0",
-  "changelog": "Đại tu giao diện Sora Mobile 2.0 (Velvet Editorial + Liquid Capsule): Topbar 1 tầng kèm lời chào theo giờ, Mini-Player capsule 60dp nổi với nút Play tròn & vạch tiến độ mảnh, Bottom Bar 4 tab 100% tiếng Việt (Trang chủ, Tìm kiếm, Thư viện, Hàng đợi), Quick-Picks 2 cột & kệ bìa editorial không khung trên Trang chủ, Now Playing kiểu Spotify với nền mờ động & thẻ Lời bài hát kính trong suốt đồng bộ sẵn từ 0:00 (LRCLib + NetEase, tự ẩn dòng phụ trùng ngôn ngữ, nhãn Song ngữ), hàng nút icon gọn, Hàng đợi phẳng kèm menu ⋯, lưới tâm trạng hài hòa ở Tìm kiếm và sửa triệt để lỗi màu trắng đục trên Liquid Glass."
+  "sha256": "0a4aa8470d8ea942c86aaa7d67eed4fb815a89c29d96774e45dfe7616aff1066",
+  "changelog": "Ra mắt Sora Jam (phòng nghe nhạc chung PC ↔ Mobile đồng bộ < 300ms không cần đăng nhập, tự cấp User-00000, Role tùy chỉnh 12 màu & 4 quyền kiểu Discord, hàng đợi chung, chỉnh lệch lời & reaction bay nổi), Sora Mood Flow 6 tâm trạng 1 chạm (Ngủ sâu tự hẹn giờ 30p) + Gu nhạc cá nhân đồng bộ 2 chiều, tối ưu hóa sâu (0 cảnh báo Rust, cold-start nhanh, tự làm mới stream khi dừng ≥25 phút, phân tích & dọn cache trực quan), Lobby 1 khung thoáng gọn với icon Sora Jam riêng và thông báo Micro-Pill gọn trên đỉnh tự tắt sau 1.6s."
 }
