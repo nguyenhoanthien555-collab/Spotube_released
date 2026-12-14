@@ -1,10 +1,10 @@
 {
-  "version": "0.4.0",
-  "versionCode": 5,
+  "version": "0.4.1",
+  "versionCode": 6,
   "repo": "nguyenhoanthien555-collab/Spotube_released",
   "branch": "main",
   "apkUrl": "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
   "iosUrl": "https://github.com/nguyenhoanthien555-collab/Spotube_released",
-  "sha256": "a432c8594c2fc523784cb753ae5556b57e4959ff15e64926d7b397afa300d274",
-  "changelog": "Nâng cấp mượt mà toàn diện: Visualizer 60 FPS, ảnh bìa thumbnail nén trước giúp cuộn siêu mượt, cache âm thanh LRU 300 MB (có nút xóa trong Cài đặt), nạp sẵn bài kế tiếp (Standby MediaPlayer), thanh chỉnh lệch lời (Lyric Offset) + tìm lời LRCLib trực tiếp, thông báo hệ thống có ảnh bìa đầy đủ & thanh tua, cử chỉ vuốt Mini-Player kèm rung nhẹ, Xóa hàng đợi, Skeleton khi tải và đồng bộ Sora Cloud 2 chiều với Sora PC (bao gồm mirror thư viện YouTube Music)."
+  "sha256": "056f91521df75aef61e651469c78f0f43941834918921925ddf229cd0bbf9437",
+  "changelog": "Đồng bộ trang Home YouTube Music cá nhân hóa 2 chiều với Sora PC (Khám phá & Tuyển tập nổi bật đúng gu tài khoản, chặn danh sách Top ẩn danh ghi đè khi đã đăng nhập Sora Cloud), sửa triệt để xung đột vuốt ngang/dọc trên Home (khóa trục axis-lock mượt 1:1), nâng cấp lưới Theme 2 cột gọn gàng trong Cài đặt, chuyển toàn bộ lời gọi JNI sang luồng nền và gỡ animation thừa giúp cuộn siêu mượt."
 }
