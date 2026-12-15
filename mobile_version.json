@@ -1,10 +1,10 @@
 {
-  "version": "0.6.0",
-  "versionCode": 8,
+  "version": "0.7.0",
+  "versionCode": 9,
   "repo": "nguyenhoanthien555-collab/Spotube_released",
   "branch": "main",
   "apkUrl": "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
   "iosUrl": "https://github.com/nguyenhoanthien555-collab/Spotube_released",
-  "sha256": "0a4aa8470d8ea942c86aaa7d67eed4fb815a89c29d96774e45dfe7616aff1066",
-  "changelog": "Ra mắt Sora Jam (phòng nghe nhạc chung PC ↔ Mobile đồng bộ < 300ms không cần đăng nhập, tự cấp User-00000, Role tùy chỉnh 12 màu & 4 quyền kiểu Discord, hàng đợi chung, chỉnh lệch lời & reaction bay nổi), Sora Mood Flow 6 tâm trạng 1 chạm (Ngủ sâu tự hẹn giờ 30p) + Gu nhạc cá nhân đồng bộ 2 chiều, tối ưu hóa sâu (0 cảnh báo Rust, cold-start nhanh, tự làm mới stream khi dừng ≥25 phút, phân tích & dọn cache trực quan), Lobby 1 khung thoáng gọn với icon Sora Jam riêng và thông báo Micro-Pill gọn trên đỉnh tự tắt sau 1.6s."
+  "sha256": "882ce049d2bb36b1254fd1ac4a5a74eb16a60e9186ceb996d75ca107cd359759",
+  "changelog": "Nâng cấp lớn Sora Jam v0.7.0: đồng bộ siêu chính xác < 40ms (microsecond Firestore :batchGet, PLL 250ms, MediaPlayer.SEEK_CLOSEST, bù write-lag & nút Trễ loa ±25ms từng máy), Chat chữ phòng 4 tab kiểu Discord (màu/nhãn role, xóa tin nhắn, badge đếm tin chưa đọc) và Voice Chat WebRTC Opus xuyên nền tảng PC ↔ Mobile (SoraVoiceEngine tự xin quyền micro, lọc ồn/vọng phần cứng, vòng xanh khi nói, Mic bật / Nghe bật / tự Giảm nhạc 45%)."
 }
