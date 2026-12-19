@@ -1,10 +1,10 @@
 {
-  "version": "0.8.0",
-  "versionCode": 10,
+  "version": "0.8.1",
+  "versionCode": 11,
   "repo": "nguyenhoanthien555-collab/Spotube_released",
   "branch": "main",
   "apkUrl": "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
   "iosUrl": "https://github.com/nguyenhoanthien555-collab/Spotube_released",
-  "sha256": "7d050ea22cd36cc2c6ec96d7fcdeac6a12c801e9fed126b17a6c02bceb4e8858",
-  "changelog": "Phát hành Sora Mobile v0.8.0 (versionCode 10): chặn thoát app khi vuốt/bấm Back (SoraMainActivity), ảnh đại diện tùy chỉnh đồng bộ PC ↔ Mobile, sửa quyền Micro Android 15 & nút mở Cài đặt, giao diện Chat Jam Velvet Editorial gom nhóm, sửa nút IconButton & Role Editor, thêm + Radio / Xóa sạch / kick phiên cũ cùng tài khoản, mở khóa load bài đa tầng (auth + bản audio tương đương + PC Bridge) và nâng cấp Radio/ExtendRadio lọc rác."
+  "sha256": "49a370bfad89d9ebcf90092c61612b51654dcd95552759e640a09c0473ec4f43",
+  "changelog": "Phát hành Sora Mobile v0.8.1 (versionCode 11): đồng bộ Sora Jam Ready-Barrier hai pha (auto/strict/quorum/live, không còn phát lệch hay nhảy tua khi vào bài mới), ClockSync min-RTT 5 mẫu, load tạm dừng tắt tiếng trước giờ G, pre-warm Top-2 hàng đợi và báo lỗi tải ngay không làm treo phòng."
 }
