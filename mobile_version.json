@@ -1,10 +1,10 @@
 {
-  "version": "0.7.0",
-  "versionCode": 9,
+  "version": "0.8.0",
+  "versionCode": 10,
   "repo": "nguyenhoanthien555-collab/Spotube_released",
   "branch": "main",
   "apkUrl": "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
   "iosUrl": "https://github.com/nguyenhoanthien555-collab/Spotube_released",
-  "sha256": "882ce049d2bb36b1254fd1ac4a5a74eb16a60e9186ceb996d75ca107cd359759",
-  "changelog": "Nâng cấp lớn Sora Jam v0.7.0: đồng bộ siêu chính xác < 40ms (microsecond Firestore :batchGet, PLL 250ms, MediaPlayer.SEEK_CLOSEST, bù write-lag & nút Trễ loa ±25ms từng máy), Chat chữ phòng 4 tab kiểu Discord (màu/nhãn role, xóa tin nhắn, badge đếm tin chưa đọc) và Voice Chat WebRTC Opus xuyên nền tảng PC ↔ Mobile (SoraVoiceEngine tự xin quyền micro, lọc ồn/vọng phần cứng, vòng xanh khi nói, Mic bật / Nghe bật / tự Giảm nhạc 45%)."
+  "sha256": "7d050ea22cd36cc2c6ec96d7fcdeac6a12c801e9fed126b17a6c02bceb4e8858",
+  "changelog": "Phát hành Sora Mobile v0.8.0 (versionCode 10): chặn thoát app khi vuốt/bấm Back (SoraMainActivity), ảnh đại diện tùy chỉnh đồng bộ PC ↔ Mobile, sửa quyền Micro Android 15 & nút mở Cài đặt, giao diện Chat Jam Velvet Editorial gom nhóm, sửa nút IconButton & Role Editor, thêm + Radio / Xóa sạch / kick phiên cũ cùng tài khoản, mở khóa load bài đa tầng (auth + bản audio tương đương + PC Bridge) và nâng cấp Radio/ExtendRadio lọc rác."
 }
