@@ -1,4 +1,4 @@
-# Sora — Cài đặt nhanh 1-Click (v1.11.2)
+# Sora — Cài đặt nhanh 1-Click (v1.11.3)
 
 Trình phát nhạc YouTube Music desktop siêu nhẹ, lời bài hát đồng bộ đa nguồn (LRCLib / Musixmatch / NetEase), Audio Pro DSP, phát nối tiếp không khựng và **Multi-Theme Studio (22 chủ đề + 805+ giao diện Anime/Japanese tự phối màu theo ảnh nền)**.
 
@@ -7,5 +7,5 @@ Trình phát nhạc YouTube Music desktop siêu nhẹ, lời bài hát đồng b
 2. Mở tệp vừa tải và bấm **Cài đặt Sora** (mặc định cài vào `%LocalAppData%\Sora`, **không cần quyền Administrator**).
 3. Mở **Sora** từ màn hình Desktop hoặc Start Menu — có sẵn nút tự cập nhật trong app cho các phiên bản mới!
 
-## Cập nhật mới nhất (`v1.11.2`)
-- Đơn giản hóa giao diện PC & Mobile: bỏ nút Tune (#btn-dsp) góc dưới phải thanh player bar (vẫn mở được Audio Studio trong Settings), ẩn nhãn kỹ thuật lộ liễu (Instant Engine, Revision #N, badge BUFFERING), dọn gọn thanh Now Playing lời bài hát, gom Lệch lời / Trễ loa / Đồng bộ vào nút Cài đặt phòng trong Sora Jam. Kèm optimistic lock (updateTime + retry) cho Sora Jam Mobile, chip sẵn sàng trên thành viên, làm sáng icon tai nghe cảm xúc và khử lặp bài ở Home Mobile.
+## Cập nhật mới nhất (`v1.11.3`)
+- Sửa triệt để lỗi PC không phát được bài rồi tự skip: tự mở kết nối TCP mới (Connection: close) khi dính 403/10054 từ googlevideo.com (10/10 bài phát/tải mượt thay vì 5/10 got=0), chặn ghép lệch format/độ dài khi resume giữa chừng, cô lập HTTP session đa thread, thăm dò song song format nhanh hơn, nới timeout nạp lạnh ban đầu lên 25s (stall giữa bài 10s), và bổ sung toàn bộ bản vá audit P0/P1/P2 (Voice Auto-Duck, WebRTC race, XSS, CORS/SSRF, Sora Jam & Cloud).
