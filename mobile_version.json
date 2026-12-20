@@ -1,10 +1,10 @@
 {
-  "version": "0.8.2",
-  "versionCode": 12,
+  "version": "0.8.3",
+  "versionCode": 13,
   "repo": "nguyenhoanthien555-collab/Spotube_released",
   "branch": "main",
   "apkUrl": "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
   "iosUrl": "https://github.com/nguyenhoanthien555-collab/Spotube_released",
-  "sha256": "132476e9753be4ddafb17097a69a43b2cdf80c77f98af163dbd825db35998e34",
-  "changelog": "Phát hành Sora Mobile v0.8.2 (versionCode 12): bổ sung optimistic lock (currentDocument.updateTime + retry) cho Sora Jam không mất cập nhật khi nhiều người thao tác đồng thời, chip trạng thái sẵn sàng gọn nhẹ trên thành viên, làm nổi icon tai nghe cảm xúc và khử lặp bài ở trang chủ Khám phá cho bạn."
+  "sha256": "69ceb83cf89ceed1a807b211b52481c55aa615d04928b55f08427fd9d425a768",
+  "changelog": "Phát hành Sora Mobile v0.8.3 (versionCode 13): làm gọn toàn diện giao diện Mobile — Trang chủ (Mood Flow 1 hàng cuộn ngang, đẩy Khám phá cho bạn lên màn đầu, header gọn 3 nút), Cài đặt (thu gọn 22 theme sau 1 hàng bấm mở), Sora Jam (gom Lời/Trễ loa vào nút Cài đặt, ẩn cảm xúc khi Chat, tự ẩn thông báo sau 4s + nút ×, gom nhóm tin nhắn đều hơn, đồng nhất chữ Mobile và làm mờ đều Role Editor)."
 }
