@@ -1,10 +1,10 @@
 {
-  "version": "0.8.1",
-  "versionCode": 11,
+  "version": "0.8.2",
+  "versionCode": 12,
   "repo": "nguyenhoanthien555-collab/Spotube_released",
   "branch": "main",
   "apkUrl": "https://raw.githubusercontent.com/nguyenhoanthien555-collab/Spotube_released/main/Sora-Android-ARM64.apk",
   "iosUrl": "https://github.com/nguyenhoanthien555-collab/Spotube_released",
-  "sha256": "49a370bfad89d9ebcf90092c61612b51654dcd95552759e640a09c0473ec4f43",
-  "changelog": "Phát hành Sora Mobile v0.8.1 (versionCode 11): đồng bộ Sora Jam Ready-Barrier hai pha (auto/strict/quorum/live, không còn phát lệch hay nhảy tua khi vào bài mới), ClockSync min-RTT 5 mẫu, load tạm dừng tắt tiếng trước giờ G, pre-warm Top-2 hàng đợi và báo lỗi tải ngay không làm treo phòng."
+  "sha256": "132476e9753be4ddafb17097a69a43b2cdf80c77f98af163dbd825db35998e34",
+  "changelog": "Phát hành Sora Mobile v0.8.2 (versionCode 12): bổ sung optimistic lock (currentDocument.updateTime + retry) cho Sora Jam không mất cập nhật khi nhiều người thao tác đồng thời, chip trạng thái sẵn sàng gọn nhẹ trên thành viên, làm nổi icon tai nghe cảm xúc và khử lặp bài ở trang chủ Khám phá cho bạn."
 }
